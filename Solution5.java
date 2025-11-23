@@ -1,7 +1,7 @@
 import java.util.Arrays;
 
 class Solution5 {
-    static final int P = 1000000007;
+   static final int P = 1000000007;
     static final int MAX_N = 100005;
 
     int[] f = new int[MAX_N];
@@ -51,3 +51,5 @@ class Solution5 {
         System.out.println("示例3结果: " + solution.numSubseq(nums3, target3) + " (期望: 61)");
     }
 }
+/**代码完成度高
+ * 评审员：王乐天 2023111998
